@@ -31,6 +31,6 @@ translator = Translator()
 
 print(f"Список доступных языков: {LANGUAGES}")
 language = input("Напишите один из доступных: ")
-translations = translator.translate(whole_text, dest=language)
+translations = translator.translate(whole_text, dest=language).text
 print(translations)
 
